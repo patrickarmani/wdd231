@@ -18,7 +18,7 @@
 
     <meta property="og:image" content="https://patrickarmani.github.io/wdd231/chamber/images/belohorizontecity.webp">
 
-    <meta property="og:url" content="https://patrickarmani.github.io/wdd231/chamber/index.html">
+    <meta property="og:url" content="https://patrickarmani.github.io/wdd231/chamber/join.html">
 
 
     <link rel="icon" href="images/favicon.ico">
@@ -41,6 +41,7 @@
     <script src="../scripts/last-modified.js" defer></script>
     <script src="../scripts/current-year.js" defer></script>
     <script src="scripts/hamburger.js" defer></script>
+    <script src="scripts/timestamp.js" defer></script>
 
 
 
@@ -131,7 +132,7 @@
                         <input type="text" title="Enter your last name"  id="lastName" required name="lastName" autocomplete="family-name" placeholder="Doe"><br><br>
                         
                         <label for="organizationalTitle">Organizational Title:</label><br>
-                        <input type="text" title="Enter your job title at the company" id="organizationalTitle" name="organization-title" pattern="[a-zA-Z\- ]{7,}" autocomplete="org-title" placeholder="Ex: Software Engineer"><br><br>
+                        <input type="text" title="Enter your job title at the company" id="organizationalTitle" name="organization-title" pattern="[a-zA-Z\- ]{7,}" autocomplete="organization-title" placeholder="Ex: Software Engineer"><br><br>
                         
                         <label for="mobPhone">Enter your mobile phone:</label><br>
                         <small>Format: 12-94567-8901</small>
@@ -143,10 +144,10 @@
 
                             
                         <label for="email">* Email:</label>
-                        <input type = "email" title="Enter your best email" name="email" id="email" required autocomplete="email" />
+                        <input type = "email" title="Enter your best email" name="email" id="email" required autocomplete="email" placeholder="youremail@example.com.br"/>
                         
                         <label for="description">A business/organization's description:</label>
-                        <textarea name="companyDescription" id="description" rows="7" cols="49" placeholder="My company specializes in... We produce...Our Mission is..."></textarea>
+                        <textarea title="Enter your organization's description" name="companyDescription" id="description" rows="7" cols="49" placeholder="My company specializes in... We produce...Our Mission is..."></textarea>
 
                         <input type="hidden" name="timeStamp" id="timeStamp" value="">
 
@@ -163,9 +164,9 @@
                         <label><input type="radio" name="radio" value="gold" /> Gold Membership</label>
                     </fieldset>
 
-                    <button>
-                        <input type="submit" value="Subscribe!">
-                    </button>
+                    
+                    <input type="submit" value="Subscribe!">
+                   
 
                 </form>
             </section>
@@ -173,7 +174,7 @@
 
         </div>
 
-
+        
     </main>
 
     <footer>

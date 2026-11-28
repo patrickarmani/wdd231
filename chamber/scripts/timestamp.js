@@ -1,0 +1,1 @@
+document.getElementById("timeStamp").value = new Date().toISOString();
