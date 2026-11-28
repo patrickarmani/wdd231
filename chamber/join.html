@@ -42,6 +42,7 @@
     <script src="../scripts/current-year.js" defer></script>
     <script src="scripts/hamburger.js" defer></script>
     <script src="scripts/timestamp.js" defer></script>
+    <script src="scripts/membership.js" defer></script>
 
 
 
@@ -187,29 +188,60 @@
             </section>
 
 
+        
+
+            <section class="card">
+                <section>
+                    <h2>Non Profit Membership</h2>
+                    <a href="#" id="npLink">Learn More</a>
+
+                </section>
+                    
+                <section>
+                    <h2>Bronze Membership</h2>
+                    <a href="#" id="bronzeLink">Learn More</a>
+                </section>
+                    
+                <section>
+                    <h2>Silver Membership</h2>
+                    <a href="#" id="silverLink">Learn More</a>
+                </section>
+
+                <section>
+                    <h2>Gold Membership</h2>
+                    <a href="#" id="goldLink">Learn More</a>
+                </section>
+
+            </section>
         </div>
 
-        <section class="card">
-            <section>
-                <h3>NP Membership</h3>
-                <a href="#" id="npLink">Learn More</a>
+            <dialog id="npModal">
+                <h2>Non Profit Membership </h2>
+                <p>Free</p>
+                <p>Networking</p>
+                <button type="button" id="closeNp">close</button>
+            </dialog>
 
-            </section>
-                
-            <section>
-                <h3>Bronze Membership</h3>
-            </section>
-                
-            <section>
-                <h3>Silver Membership</h3>
-            </section>
+            <dialog id="bronzeModal">
+                <h2>Bronze Membership </h2>
+                <p>R$ 99,00</p>
+                <p>Networking, Special Events</p>
+                <button type="button" id="closeBronze">close</button>
+            </dialog>
 
-            <section>
-                <h3>Bronze Membership</h3>
-            </section>
+            <dialog id="silverModal">
+                <h2>Silver Membership </h2>
+                <p>R$ 199,00</p>
+                <p>Networking, Special Events, Training</p>
+                <button type="button" id="closeSilver">close</button>
+            </dialog>
 
-        </section>
-
+            <dialog id="goldModal">
+                <h2>Gold Membership </h2>
+                <p>R$ 299,00</p>
+                <p>Networking, Special Events, Training, Advertising</p>
+                <button type="button" id="closeGold">close</button>
+            </dialog>
         
     </main>
 

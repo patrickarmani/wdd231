@@ -265,6 +265,13 @@ input {
 fieldset .level {
     align-items: flex-start;
 }
+
+.card {
+    border: 1px solid var(--color-active);
+    align-items: center;
+    border-radius: 4px;
+}
+
 footer {
     background-color: var(--color-primary);
     display: flex;
