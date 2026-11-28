@@ -124,33 +124,48 @@
 
                 <form action="thankyou.html" method="get">
                     <fieldset> 
-                        
-                        <label for="firstName">First name:</label><br>
-                        <input type="text" title="Enter your first name"  id="firstName" required name="firstName" autocomplete="given-name" placeholder="John"><br>
-                        
-                        <label for="lastName">Last name:</label><br>
-                        <input type="text" title="Enter your last name"  id="lastName" required name="lastName" autocomplete="family-name" placeholder="Doe"><br><br>
-                        
-                        <label for="organizationalTitle">Organizational Title:</label><br>
-                        <input type="text" title="Enter your job title at the company" id="organizationalTitle" name="organization-title" pattern="[a-zA-Z\- ]{7,}" autocomplete="organization-title" placeholder="Ex: Software Engineer"><br><br>
-                        
-                        <label for="mobPhone">Enter your mobile phone:</label><br>
-                        <small>Format: 12-94567-8901</small>
-                        <input type="tel" title="Enter your mobile phone" id="mobPhone" name="mobPhone" pattern="[1-9]{2}-9[0-9]{4}-[0-9]{4}" required autocomplete="tel" placeholder="12-94567-8901"><br><br>
+                
+                        <label>
+                            First name:
+                            <input type="text" title="Enter your first name" id="firstName" required name="firstName" autocomplete="given-name" placeholder="John"><br>
 
-                        <label for="organization">Organization Name:</label><br>
-                        <input type="text" title="Enter your company's name" id="organization" required name="businessOrganizationName"
-                         autocomplete="organization" placeholder="Ex: Google"><br><br>
+                        </label>
 
+                        <label>
+                            Last name:
+                            <input type="text" title="Enter your last name"  id="lastName" required name="lastName" autocomplete="family-name" placeholder="Doe"><br>
+                        
+                        </label><br>
+
+                        <label>
+                            Organizational Title:
+                            <input type="text" title="Enter your job title at the company" id="organizationalTitle" name="organization-title" pattern="[a-zA-Z\- ]{7,}" autocomplete="organization-title" placeholder="Ex: Software Engineer"><br><br>
+                        </label><br>
+
+                        <label>
+                            Enter your mobile phone:
+                                <small>Format: 12-94567-8901</small>
+                                <input type="tel" title="Enter your mobile phone" id="mobPhone" name="mobPhone" pattern="[1-9]{2}-9[0-9]{4}-[0-9]{4}" required autocomplete="tel" placeholder="12-94567-8901"><br>
+                            </label><br>
+
+                        <label>
+                            Organization Name:
+                            <input type="text" title="Enter your company's name" id="organization" required name="businessOrganizationName" autocomplete="organization" placeholder="Ex: Google">
+                        </label><br>
                             
-                        <label for="email">* Email:</label>
-                        <input type = "email" title="Enter your best email" name="email" id="email" required autocomplete="email" placeholder="youremail@example.com.br"/>
+                        <label>
+                            Email:
+                            <input type = "email" title="Enter your best email" name="email" id="email" required autocomplete="email" placeholder="youremail@example.com.br"/>
+                        </label><br>
                         
-                        <label for="description">A business/organization's description:</label>
-                        <textarea title="Enter your organization's description" name="companyDescription" id="description" rows="7" cols="49" placeholder="My company specializes in... We produce...Our Mission is..."></textarea>
+                        <label>
+                            A business/organization's description:
+                            <textarea title="Enter your organization's description" name="companyDescription" id="description" rows="7" cols="40" placeholder="My company specializes in... We produce...Our Mission is..."></textarea>
+                        </label><br>
 
-                        <input type="hidden" name="timeStamp" id="timeStamp" value="">
-
+                        
+                            <input type="hidden" name="timeStamp" id="timeStamp" value="">
+                        
 
 
                     </fieldset>
@@ -158,10 +173,10 @@
 
                     <fieldset class="level">
                         <legend>Select your membership level</legend>
-                        <label><input type="radio" name="radio" value="np" /> NP Membership</label>
-                        <label><input type="radio" name="radio" value="bronze" /> Bronze Membership</label>
-                        <label><input type="radio" name="radio" value="silver" /> Silver Membership</label>
-                        <label><input type="radio" name="radio" value="gold" /> Gold Membership</label>
+                        <label><input type="radio" name="radio" value="np" />NP Membership</label>
+                        <label><input type="radio" name="radio" value="bronze" />Bronze Membership</label>
+                        <label><input type="radio" name="radio" value="silver" />Silver Membership</label>
+                        <label><input type="radio" name="radio" value="gold" />Gold Membership</label>
                     </fieldset>
 
                     
@@ -173,6 +188,27 @@
 
 
         </div>
+
+        <section class="card">
+            <section>
+                <h3>NP Membership</h3>
+                <a href="#" id="npLink">Learn More</a>
+
+            </section>
+                
+            <section>
+                <h3>Bronze Membership</h3>
+            </section>
+                
+            <section>
+                <h3>Silver Membership</h3>
+            </section>
+
+            <section>
+                <h3>Bronze Membership</h3>
+            </section>
+
+        </section>
 
         
     </main>
