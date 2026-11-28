@@ -41,8 +41,7 @@
     <script src="../scripts/last-modified.js" defer></script>
     <script src="../scripts/current-year.js" defer></script>
     <script src="scripts/hamburger.js" defer></script>
-    <script src="scripts/weather.js" defer></script>
-    <script src="scripts/spotlights.js" defer></script>
+
 
 
 
@@ -90,9 +89,9 @@
             <nav id="mySidenav">
 
                 <ul>
-                    <li><a class="active" href="index.html">Home</a></li>
+                    <li><a href="index.html">Home</a></li>
                     <li><a href="#">Discover</a></li>
-                    <li><a href="join.html">Join Us</a></li>
+                    <li><a class="active" href="join.html">Join Us</a></li>
                     <li><a href="directory.html">Directory</a></li>
                 </ul>
 
@@ -126,30 +125,37 @@
                     <fieldset> 
                         
                         <label for="firstName">First name:</label><br>
-                        <input type="text" id="firstName" required name="firstName" autocomplete="given-name" placeholder="John"><br>
+                        <input type="text" title="Enter your first name"  id="firstName" required name="firstName" autocomplete="given-name" placeholder="John"><br>
                         
                         <label for="lastName">Last name:</label><br>
-                        <input type="text" id="lastName" required name="lastName" autocomplete="family-name" placeholder="Doe"><br><br>
+                        <input type="text" title="Enter your last name"  id="lastName" required name="lastName" autocomplete="family-name" placeholder="Doe"><br><br>
                         
                         <label for="organizationalTitle">Organizational Title:</label><br>
-                        <input type="text" id="organizationalTitle" required name="orgTitle" autocomplete="org-title" placeholder="organization-title"><br><br>
+                        <input type="text" title="Enter your job title at the company" id="organizationalTitle" name="organization-title" pattern="[a-zA-Z\- ]{7,}" autocomplete="org-title" placeholder="Ex: Software Engineer"><br><br>
                         
                         <label for="mobPhone">Enter your mobile phone:</label><br>
-                        <small>Format: 12-34567-8901</small>
-                        <input type="tel" id="mobPhone" name="mobPhone" pattern="[1-9]{2}-9[0-9]{4}-[0-9]{4}" required autocomplete="tel" placeholder="12-94567-8901"><br><br>
-                        
+                        <small>Format: 12-94567-8901</small>
+                        <input type="tel" title="Enter your mobile phone" id="mobPhone" name="mobPhone" pattern="[1-9]{2}-9[0-9]{4}-[0-9]{4}" required autocomplete="tel" placeholder="12-94567-8901"><br><br>
+
+                        <label for="organization">Organization Name:</label><br>
+                        <input type="text" title="Enter your company's name" id="organization" required name="businessOrganizationName"
+                         autocomplete="organization" placeholder="Ex: Google"><br><br>
+
+                            
                         <label for="email">* Email:</label>
-                        <input name="email" id="email" required type="email" autocomplete="exemple@exemple.com" />
+                        <input type = "email" title="Enter your best email" name="email" id="email" required autocomplete="email" />
                         
                         <label for="description">A business/organization's description:</label>
-                        <input name="description" id="description" required type="text" autocomplete="exemple@exemple.com" />
+                        <textarea name="companyDescription" id="description" rows="7" cols="49" placeholder="My company specializes in... We produce...Our Mission is..."></textarea>
+
+                        <input type="hidden" name="timeStamp" id="timeStamp" value="">
 
 
 
                     </fieldset>
 
 
-                    <fieldset>
+                    <fieldset class="level">
                         <legend>Select your membership level</legend>
                         <label><input type="radio" name="radio" value="np" /> NP Membership</label>
                         <label><input type="radio" name="radio" value="bronze" /> Bronze Membership</label>
@@ -157,13 +163,15 @@
                         <label><input type="radio" name="radio" value="gold" /> Gold Membership</label>
                     </fieldset>
 
-                    <input type="submit" value="Subscribe!">
+                    <button>
+                        <input type="submit" value="Subscribe!">
+                    </button>
 
                 </form>
             </section>
 
 
- 
+        </div>
 
 
     </main>

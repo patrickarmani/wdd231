@@ -262,6 +262,9 @@ input {
     width: 60%;
 }
 
+fieldset .level {
+    align-items: flex-start;
+}
 footer {
     background-color: var(--color-primary);
     display: flex;
