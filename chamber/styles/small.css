@@ -440,4 +440,47 @@ footer {
     padding-bottom: 12px;
 }
 
+/* JOIN PAGE - FORM */
 
+.join-form input[type="text"], 
+.join-form input[type="tel"], 
+.join-form input[type="email"],
+.join-form textarea {
+    display: block;
+    width: 100%;
+    margin-left: 0;
+    padding: 12px;
+    border: 1px solid var(--color-border);
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+.join-form input[type="radio"] {
+    display: inline-block;
+    margin-left: 0;
+    margin-right: 15px;
+    width: auto;
+}
+
+.join-form input[type="submit"] {
+    display: block;
+    background-color: var(--color-secondary);
+    color: var(--color-text-light);
+    border: 0;
+    border-radius: 6px;
+    width: 90%;
+    padding: 14px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 16px auto;
+}
+
+.join-form input[type="submit"]:hover {
+    background-color: var(--color-hover);
+}
+
+
+.join-form label {
+    margin-right: 1rem;
+}
