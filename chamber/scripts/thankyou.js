@@ -12,8 +12,6 @@ document.getElementById("mobPhone").textContent = params.get("mobPhone");
 
 document.getElementById("organization").textContent = params.get("businessOrganizationName");
 
-document.getElementById("organization").textContent = params.get("businessOrganizationName");
-
 document.getElementById("description").textContent = params.get("companyDescription");
 
 document.getElementById("timeStamp").textContent = params.get("timeStamp");

@@ -280,5 +280,16 @@
     align-items: stretch;
 }
 
+/* THANK YOU PAGE */
+.thanks {
+    max-width: 40rem;
+    margin: 24px auto;
+}
+
+.join-grid {
+    grid-template-columns: 2fr 1fr;
+    align-items: start;
+}
 
 }
+
