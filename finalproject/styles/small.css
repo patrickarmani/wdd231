@@ -6,6 +6,8 @@
     --color-decorative: #7D8F8B;
     --color-accent: #6B8784;
 
+    --font-heading: "Michroma", sans-serif;
+    --font-body: "Oswald", sans-serif;
 }
 
 * {
@@ -16,7 +18,8 @@ body {
     margin: 0;
     background-color: var(--color-background);
     color: var(--color-text);
-    font-family: "Roboto", sans-serif;
+    font-family: var(--font-body);
+    font-weight: 400;
 }
 
 header {
@@ -33,6 +36,11 @@ main {
     margin: 0 auto;
 }
 
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    font-weight: 400;
+}
+
 #identity {
     display: flex;
     gap: 15px;
@@ -41,7 +49,7 @@ main {
 
 table {
     border-collapse: collapse;
-    border: 2px solid var(--color-accent);
+    border: 2px solid white;
     font-family: "Roboto";
     font-size: 0.8rem;
     letter-spacing: 1px;
@@ -60,9 +68,37 @@ tbody {
 }
 
 #color-one {
-    background-color: var(--color-primary);
+    background-color: var(--color-primary)
 }
 
 #color-two {
-    background-color: var(--color-secondary) ;
+    background-color: var(--color-secondary) 
+}
+
+#color-three {
+    background-color: var(--color-background) 
+}
+
+#color-four {
+    background-color: var(--color-decorative)
+}
+
+#color-five {
+    background-color: var(--color-accent)
+}
+
+#michroma-font {
+    font-family: var(--font-heading);
+    background-color: var(--color-primary);
+    padding: 5px;
+    color: var(--color-secondary);
+    letter-spacing: 0.2rem;
+}
+
+.oswald-font {
+    font-family: var(--font-body);
+    background-color: var(--color-primary);
+    padding: 5px;
+    color: var(--color-secondary);
+    letter-spacing: 0.2rem;
 }
