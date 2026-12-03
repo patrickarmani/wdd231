@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discover Belo Horizonte</title>
+    <meta name="author" content="Patrick M. A. S. Armani">
+    <meta name="description"
+        content="Discover eight notable attractions in Belo Horizonte, Brazil, and explore the city's culture, history, architecture, and natural beauty.">
+
+
+    <meta property="og:title" 
+        content="Discover Belo Horizonte">
+    
+    <meta property="og:type" content="website">
+
+    <meta property="og:description"
+        content="Discover eight notable attractions in Belo Horizonte, Brazil, and explore the city's culture, history, architecture, and natural beauty.">
+
+    <meta property="og:image" 
+        content="https://patrickarmani.github.io/wdd231/chamber/images/belohorizontecity.webp">
+
+    <meta property="og:url" 
+        content="https://patrickarmani.github.io/wdd231/chamber/join.html">
+
+
+    <link rel="icon" href="images/favicon.ico">
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+
+
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
+
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+
+
+    <script src="../scripts/last-modified.js" defer></script>
+    <script src="../scripts/current-year.js" defer></script>
+    <script src="scripts/hamburger.js" defer></script>
+    <script src="scripts/discover.js" type="module"></script>
+
+
+
+
+
+</head>
+
+<body>
+    <header>
+        <div class="header-container">
+            <div class="header-content">
+                <img id="logobh" src="images/bhchambercommercelogo.svg" alt="site logo" width="50" height="50">
+
+                <span class="site-name">
+                    Belo Horizonte
+                    <br>
+                    Chamber of Commerce</span>
+
+                <span class="site-name-desktop">
+
+                    Belo Horizonte Chamber of Commerce
+
+                </span>
+
+                <span class="menu-trigger">
+                    <button id="nav-button" class="hamburger" type="button" aria-label="Toggle navigation"
+                        aria-controls="mySidenav" aria-expanded="false">
+
+                        <svg class="menu-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"
+                            aria-hidden="true">
+
+                            <path class="line--1" d="M0 40h62c13 0 6 28-4 18L35 35" />
+
+                            <path class="line--2" d="M0 50h70" />
+
+                            <path class="line--3" d="M0 60h62c13 0 6-28-4-18L35 65" />
+
+                        </svg>
+                    </button>
+                </span>
+
+            </div>
+
+
+
+            <nav id="mySidenav">
+
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a class="active" href="discover.html" aria-current="page">Discover</a></li>
+                    <li><a href="join.html">Join Us</a></li>
+                    <li><a href="directory.html">Directory</a></li>
+                </ul>
+
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <h1>Join the Belo Horizonte Chamber of Commerce</h1>
+
+        <section class="hero" aria-label="Welcome to Belo Horizonte">
+            <img src="images/belohorizontecity.webp" alt="View of Belo Horizonte, Minas Gerais, Brazil" width="1600"
+                height="900">
+            <div class="hero-content">
+                <h2>Join us</h2>
+                <p>Join us in this business community in Belo Horizonte.</p>
+                <a href="join.html" class="hero-cta">
+                    Join the Chamber
+                </a>
+
+            </div>
+
+        </section>
+        <div class="home-info-grid join-grid">
+
+
+            <section class="join-form">
+                <h2>Membership application form</h2>
+
+                <form action="thankyou.html" method="get">
+                    <fieldset> 
+                
+                        <label>
+                            First name:
+                            <input type="text" title="Enter your first name" id="firstName" required name="firstName" autocomplete="given-name" placeholder="John"><br>
+
+                        </label>
+
+                        <label>
+                            Last name:
+                            <input type="text" title="Enter your last name"  id="lastName" required name="lastName" autocomplete="family-name" placeholder="Doe"><br>
+                        
+                        </label><br>
+
+                        <label>
+                            Organizational Title:
+                            <input type="text" title="Enter your job title at the company" id="organizationalTitle" name="organization-title" pattern="[a-zA-Z\- ]{7,}" autocomplete="organization-title" placeholder="Ex: Software Engineer"><br><br>
+                        </label><br>
+
+                        <label>
+                            Enter your mobile phone:
+                                <small>Format: 12-94567-8901</small>
+                                <input type="tel" title="Enter your mobile phone" id="mobPhone" name="mobPhone" pattern="[1-9]{2}-9[0-9]{4}-[0-9]{4}" required autocomplete="tel" placeholder="12-94567-8901"><br>
+                            </label><br>
+
+                        <label>
+                            Organization Name:
+                            <input type="text" title="Enter your company's name" id="organization" required name="businessOrganizationName" autocomplete="organization" placeholder="Ex: Google">
+                        </label><br>
+                            
+                        <label>
+                            Email:
+                            <input type = "email" title="Enter your best email" name="email" id="email" required autocomplete="email" placeholder="youremail@example.com.br"/>
+                        </label><br>
+                        
+                        <label>
+                            A business/organization's description:
+                            <textarea title="Enter your organization's description" name="companyDescription" id="description" rows="7" cols="40" placeholder="My company specializes in... We produce...Our Mission is..."></textarea>
+                        </label><br>
+
+                        
+                            <input type="hidden" name="timeStamp" id="timeStamp" value="">
+                        
+
+
+                    </fieldset>
+
+
+                    <fieldset class="level">
+                        <legend>Select your membership level</legend>
+                        <label><input type="radio" name="radio" value="np" />NP Membership</label>
+                        <label><input type="radio" name="radio" value="bronze" />Bronze Membership</label>
+                        <label><input type="radio" name="radio" value="silver" />Silver Membership</label>
+                        <label><input type="radio" name="radio" value="gold" />Gold Membership</label>
+                    </fieldset>
+
+                    
+                    <input type="submit" value="Subscribe!">
+                   
+
+                </form>
+            </section>
+
+
+        
+
+            <section class="card">
+                <section>
+                    <h2>Non Profit Membership</h2>
+                    <a href="#" id="npLink">Learn More</a>
+
+                </section>
+                    
+                <section>
+                    <h2>Bronze Membership</h2>
+                    <a href="#" id="bronzeLink">Learn More</a>
+                </section>
+                    
+                <section>
+                    <h2>Silver Membership</h2>
+                    <a href="#" id="silverLink">Learn More</a>
+                </section>
+
+                <section>
+                    <h2>Gold Membership</h2>
+                    <a href="#" id="goldLink">Learn More</a>
+                </section>
+
+            </section>
+        </div>
+
+            <dialog id="npModal">
+                <h2>Non Profit Membership </h2>
+                <p>Free</p>
+                <p>Networking</p>
+                <button type="button" id="closeNp">close</button>
+            </dialog>
+
+            <dialog id="bronzeModal">
+                <h2>Bronze Membership </h2>
+                <p>R$ 99,00</p>
+                <p>Networking, Special Events</p>
+                <button type="button" id="closeBronze">close</button>
+            </dialog>
+
+            <dialog id="silverModal">
+                <h2>Silver Membership </h2>
+                <p>R$ 199,00</p>
+                <p>Networking, Special Events, Training</p>
+                <button type="button" id="closeSilver">close</button>
+            </dialog>
+
+            <dialog id="goldModal">
+                <h2>Gold Membership </h2>
+                <p>R$ 299,00</p>
+                <p>Networking, Special Events, Training, Advertising</p>
+                <button type="button" id="closeGold">close</button>
+            </dialog>
+        
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <section id="chamberdatas">
+                <h2>Belo Horizonte Chamber of Commerce</h2>
+                <p>Otacílio Negrão de Lima Avenue 3000 <br> Belo Horizonte | Minas Gerais <br> Brazil | info@bhcc.org
+                    <br>
+                    (31) 1342- 5678</p>
+
+
+            </section>
+
+            <div id="socialMedia">
+                <a href="https://www.linkedin.com/in/patrickarmani/"><img src="../images/linkedin.svg" alt="linkedin"
+                        width="70" height="70"></a>
+                <a href="https://github.com/patrickarmani"><img src="../images/github.svg" alt="github" width="70"
+                        height="70"></a>
+                <a href="https://x.com/"><img src="../images/twitter-alt.svg" alt="twiter" width="70" height="70"></a>
+            </div>
+
+            <div id="author-data">
+                <p>
+                    &copy;
+                    <span id="currentyear"></span>
+                    &bull; Patrick M. A. S. Armani
+                    &bull; WDD 231
+                    &bull; Minas Gerais, Brazil
+                </p>
+                <p>
+                    <span id="lastModified"></span>
+                </p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
