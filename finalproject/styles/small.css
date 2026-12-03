@@ -108,7 +108,7 @@
     #michroma-font, .oswald-font {
         background-color: var(--color-primary);
         padding: 5px;
-        color: var(--color-secondary);
+        color: var(--color-background);
         letter-spacing: 0.2rem;
     }
 
