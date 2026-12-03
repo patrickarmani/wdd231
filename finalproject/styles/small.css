@@ -111,3 +111,17 @@
         color: var(--color-secondary);
         letter-spacing: 0.2rem;
     }
+
+    #wfmobile {
+        width: 100px;
+        height: auto;
+        display: block;
+        margin: 0 auto;
+    }
+
+    #wfdesktop {
+        max-width: 300px;
+        height: auto;
+        display: block;
+        margin: 0 auto;
+    }

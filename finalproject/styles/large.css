@@ -30,7 +30,7 @@
 
     #identity {
         display: flex;
-        gap: 15px;
+        gap: 50px;
         align-items: center;
     }
 
@@ -98,4 +98,14 @@
         letter-spacing: 0.2rem;
     }
 
+    #wfmobile {
+        width: 200px;
+        height: auto;
+    }
+
+    #wfdesktop {
+        max-width: 600px;
+        height: auto;
+    }
+    
 }
