@@ -1,10 +1,101 @@
 @media screen and (min-width: 768px) {
+    body {
+        margin: 0;
+        background-color: var(--color-background);
+        color: var(--color-text);
+        font-family: var(--font-body);
+        font-weight: 400;
+        font-size: 1rem;
+        letter-spacing: 0.03em;
+    }
+
     header {
-    background-color: var(--color-primary);
-    color: var(--color-secondary);
-    text-align: center;
-    padding: 1rem;
-    border: 1px solid var(--color-secondary);
-    border-radius: 14px;
-}
+        background-color: var(--color-primary);
+        color: var(--color-background);
+        text-align: center;
+        padding: 1rem;
+    }
+
+    main {
+        max-width: 1000px;
+        padding: 1rem;
+        line-height: 1.6;
+        margin: 0 auto;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+        font-family: var(--font-heading);
+        font-weight: 400;
+    }
+
+    #identity {
+        display: flex;
+        gap: 15px;
+        align-items: center;
+    }
+
+    #identity img{
+        width: 100px;
+        height: 100px;
+
+    }
+
+    table {
+        width: 90%;
+        border-collapse: collapse;
+        border: 2px solid white;
+        font-family: "Roboto";
+        font-size: 0.8rem;
+        letter-spacing: 1px;
+    }
+
+    th,
+    td {
+        border: 1px solid var(--color-decorative);
+        padding: 8px 10px;
+    }
+
+    tbody {
+
+        height: 70px;
+    }
+
+    #color-one {
+        background-color: var(--color-primary)
+    }
+
+    #color-two {
+        background-color: var(--color-secondary) 
+    }
+
+    #color-three {
+        background-color: var(--color-background) 
+    }
+
+    #color-four {
+        background-color: var(--color-decorative)
+    }
+
+    #color-five {
+        background-color: var(--color-accent)
+    }
+
+
+
+    #michroma-font {
+        font-family: var(--font-heading);
+    }
+
+    .oswald-font {
+        font-family: var(--font-body);
+    }
+
+
+    #michroma-font, .oswald-font {
+        background-color: var(--color-primary);
+        padding: 5px;
+        color: var(--color-secondary);
+        letter-spacing: 0.2rem;
+    }
+
 }
