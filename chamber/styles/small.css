@@ -534,23 +534,6 @@ footer {
         "button";
 }
 
-#discover-cards article {
-    background-color: var(--color-surface);
-    border: 1px solid var(--color-border);
-    border-radius: 8px;
-    padding: 16px;
-    display: grid;
-    gap: 12px;
-    grid-template-columns: minmax(0, 1fr);
-
-    grid-template-areas:
-        "title"
-        "photo"
-        "address"
-        "description"
-        "button";
-}
-
     #discover-cards article h2 {
         grid-area: title;
         color: var(--color-primary);
