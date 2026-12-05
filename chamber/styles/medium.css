@@ -1,0 +1,25 @@
+@media screen and (min-width: 641px) {
+
+        #discover-cards article {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+
+        grid-template-areas:
+            "title title"
+            "photo address"
+            "photo description"
+            "button button";
+    }
+
+
+}
+
+@media screen and (min-width: 641px) and (hover: hover) {
+
+    #discover-cards article img {
+        transition: filter 0.3s ease;
+    }
+
+    #discover-cards article img:hover {
+        filter: brightness(1.15);
+    }
+}

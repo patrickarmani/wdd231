@@ -105,6 +105,7 @@
         text-decoration: none;
         font-weight: 500;
         padding: 10px 15px;
+        white-space: nowrap;
     }
 
     #mySidenav a:hover {
@@ -293,3 +294,20 @@
 
 }
 
+@media screen and (min-width: 1025px) {
+
+    #discover-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    #discover-cards article {
+        grid-template-areas:
+            "title title"
+            "photo address"
+            "photo description"
+            "photo button";
+
+        grid-template-rows: auto auto 1fr auto;
+        align-items: start;
+    }
+}

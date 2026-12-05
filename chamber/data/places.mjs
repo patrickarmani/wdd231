@@ -16,7 +16,7 @@ export const places = [
     {   
     name: "Mercado Central (Central Market)",
     address: "Av. Augusto de Lima, 744 - Centro, Belo Horizonte ",
-    description: "One of Brazil's most traditional and diverse markets, featuring local products, fresh produce, and the rich culinary traditions of Minas Gerais., housing over 400 shops that sell everything from fresh produce to traditional foods from the cuisine of Minas Gerais—a culinary tradition widely considered the best in Brazil and one of the finest in Latin America.",
+    description: "One of Brazil's most traditional markets, featuring over 400 shops offering local products, fresh produce, and traditional Minas Gerais cuisine.",
     image: "images/mercado-central.webp"
     },
 
