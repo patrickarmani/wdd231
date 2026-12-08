@@ -162,7 +162,8 @@
     }
 
 
-    .hero img {
+    .hero img,
+    .learning-card img {
         width: 100%;
         height: auto;
         display: block;
@@ -183,3 +184,4 @@
         padding:0 1rem;
         margin: 0 0 1.5rem;
     }
+
