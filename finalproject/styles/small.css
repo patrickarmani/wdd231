@@ -57,6 +57,9 @@
         font-weight: 400;
     }
 
+    h1 {
+        text-align: center;
+    }
 
     .menu-trigger {
         display: flex;
@@ -159,3 +162,24 @@
     }
 
 
+    .hero img {
+        width: 100%;
+        height: auto;
+        display: block;
+}
+
+    .hero h1 {
+       font-size: 1.25rem;
+       text-align: center;
+       line-height: 1.4;
+       padding: 0 1rem; 
+       margin: 1.5rem 0 1rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+        text-align: center;
+        line-height:1.6;
+        padding:0 1rem;
+        margin: 0 0 1.5rem;
+    }
