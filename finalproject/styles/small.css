@@ -185,3 +185,49 @@
         margin: 0 0 1.5rem;
     }
 
+    .learning-cards {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap:1.5rem;
+        padding: 1rem;
+    }
+
+    .learning-card {
+        background-color:var(--color-secondary);
+        padding: 1rem;
+        border-radius: 8px;
+    }
+
+    .card-cta {
+        display: block;
+        text-align:	center;
+        text-decoration: none;
+        background-color: var(--color-primary);
+        color: var(--color-background);
+        padding: 0.75rem;
+        margin-top:	1rem;
+        border-radius: 25px;
+    }
+
+    .closing-text {
+        text-align: center;
+        font-size: 1rem;
+        line-height: 1.6;
+        padding: 0 1rem;
+        margin:	1rem 0 2rem;
+    }
+
+    footer {
+        background-color: var(--color-primary);
+        color:	var(--color-background);
+        text-align:	center;
+        padding: 1.5rem 1rem;
+    }
+
+    footer p{
+        margin:	0.5rem 0;
+    }
+
+    footer a {
+        color: var(--color-background);
+    }

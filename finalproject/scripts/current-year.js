@@ -1,0 +1,3 @@
+const d = new Date();
+const year = d.getFullYear();
+document.getElementById("currentyear").textContent = year;
