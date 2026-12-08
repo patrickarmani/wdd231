@@ -1,0 +1,105 @@
+@media screen and (min-width: 768px) {
+    header	{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 1rem;
+        padding: 0.5rem 1.5rem;
+        border-bottom:	2px solid var(--color-gold);
+        }
+    .header-content img	{
+        width:	48px;
+        height:	auto;
+    }
+    .header-content	{
+        justify-content: flex-start;
+        gap: 12px;
+    }
+    .menu-trigger	{
+        display: none;
+    }
+    .site-name	{
+        display: none;
+    }
+
+    .site-name-desktop	{
+        display: block;
+        font-size: 1rem;
+        font-weight: 400;
+        text-align: left;
+        line-height: 1.2;
+        font-size:0.9rem;
+    }
+    #navigation	{
+        display: block;
+    }
+    #navigation ul {
+        display: flex;
+        gap: 1rem;
+    } 
+
+
+    #navigation a	{
+        background-color: var(--color-dark);
+        min-width:	100px;
+        padding: 6px 16px;
+        font-size:	0.9rem;
+        font-weight: 400;
+        text-transform:	uppercase;
+        text-align:	center;
+        border-bottom:	3px solid transparent;
+    }
+
+    #navigation a.active {
+        border-left: none;
+        border-bottom:	3px solid var(--color-accent);
+        background-color: var(--color-gold);
+        color: var(--color-dark);
+        border-bottom: 3px solid transparent;
+    }
+
+    .hero img	{
+        display: none;
+    }
+
+    .hero	{
+        padding: 1.5rem 1rem;
+    }
+
+    .hero h1	{
+        font-size: 1.5rem;
+        margin: 0 0 0.75rem;
+    }
+
+    .hero p	{
+        max-width: 900px;
+	    margin: 0 auto;
+    }
+    .learning-cards	{
+        grid-template-columns: repeat(3, 1fr);
+	    gap: 2rem;
+	    max-width:	1400px;
+	    margin:	0 auto;
+	    padding: 0.5rem 2rem;
+    }
+    .closing-text	{
+        max-width:	1000px;
+	    margin:	1.5rem auto;
+    }
+
+
+    .learning-card .card-cta	{
+        width: 70%;
+	    margin:	1rem auto 0;
+	    padding: 0.5rem;
+    }
+
+    footer	{
+        padding: 1rem;
+    }
+
+    footer a {
+        display: inline-block;
+	    margin:	0.5rem 1rem 0;
+    }
+    
