@@ -1,4 +1,54 @@
-{
+[
+    {
     "id": 1,
     "name": "Blockchain",
+    "category": "Core Technology",
+    "description": "A chain of blocks linked in sequence. Each block contains cryptographic information from the previous block. It is difficult to make retroactive changes without the network noticing.",
+    "application": "Useful for payments and transfers, tracking products, and verifying the authenticity of diplomas, licenses, and documents, among other things.",
+    "image": "images/blockchain-concept.webp"
+},
+
+{
+    "id": 2,
+    "name": "Web3",
+    "category": "Internet Evolution",
+    "description": "In short, Web3 is a vision of a decentralized internet where users can have greater control over their own data and digital assets.",
+    "application": "Sending funds over the internet without relying on banks, executing loans via smart contracts, recording stages of a supply chain, registering virtual items in digital games, etc.",
+    "image": "images/web3-concept.webp"
+},
+
+{
+    "id": 3,
+    "name": "History of the Web",
+    "category": "Digital History",
+    "description": "In short: Web1 allowed users to access static, minimally interactive pages. Web2 saw the emergence of social networks and the ability to generate content, with companies controlling data and services. In Web3, users gain control over their own data and digital assets.",
+    "application": "Provide the user with context regarding the technological evolution of the internet and its possibilities.",
+    "image": "images/web-history.webp"
+},
+
+{
+    "id": 4,
+    "name": "Smart Contracts",
+    "category": "Automation",
+    "description": "A smart contract is a program stored on a blockchain that executes predefined rules when triggered and the required conditions are met.",
+    "application": "Used for loans, cryptocurrency exchanges, and payments. Employed in insurance, the recording of product deliveries, and the triggering of payments—holding funds in escrow until the conditions of a contract have been met.",
+    "image": "images/smart-contracts.webp"
+},
+
+{
+    "id": 5,
+    "name": "Bitcoin",
+    "category": "Digital Currency",
+    "description": "A decentralized digital currency that is not controlled by a central bank. Its transactions are publicly recorded and verified by the network. It has a maximum supply of 21 million bitcoins.",
+    "application": "Used for transferring funds over the internet and as a financial reserve, it is accepted by many establishments as a form of payment.",
+    "image": "images/bitcoin-concept.webp"
+},
+
+{
+    "id": 6,
+    "name": "Ethereum",
+    "category": "Blockchain Platform",
+    "description": "Ethereum is a decentralized blockchain network designed to run smart contracts and decentralized applications. Its native cryptocurrency is called Ether (ETH).",    "application": "It can be used to program smart contracts, create games, build currency exchange or lending systems, and issue digital items such as NFTs.",
+    "image": "images/ethereum-concept.webp"
 }
+]

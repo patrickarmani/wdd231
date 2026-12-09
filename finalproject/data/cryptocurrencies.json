@@ -1,0 +1,137 @@
+[
+    {
+        "id": 1,
+        "name": "Bitcoin",
+        "symbol": "BTC",
+        "category": "Digital Currency",
+        "launchDate": "January 3, 2009",
+        "origin": "Unknown geographic origin",
+        "description": "A decentralized digital currency introduced by the pseudonymous Satoshi Nakamoto.",
+        "applications": [
+            "Peer-to-peer payments",
+            "International money transfers",
+            "Digital commerce"
+        ],
+        "image": "images/bitcoin.webp"
+    },
+    {
+        "id": 2,
+        "name": "Ethereum",
+        "symbol": "ETH",
+        "category": "Smart Contract Platform",
+        "launchDate": "July 30, 2015",
+        "origin": "International development team",
+        "description": "A blockchain platform designed to support programmable smart contracts and decentralized applications.",
+        "applications": [
+            "Decentralized finance",
+            "Asset tokenization",
+            "Blockchain gaming"
+        ],
+        "image": "images/ethereum.webp"
+    },
+    {
+        "id": 3,
+        "name": "Solana",
+        "symbol": "SOL",
+        "category": "Blockchain Platform",
+        "launchDate": "March 2020",
+        "origin": "United States",
+        "description": "A blockchain platform designed to process transactions efficiently and support decentralized applications.",
+        "applications": [
+            "Digital payments",
+            "Decentralized applications",
+            "Digital collectibles"
+        ],
+        "image": "images/solana.webp"
+    },
+    {
+        "id": 4,
+        "name": "BNB",
+        "symbol": "BNB",
+        "category": "Utility Token",
+        "launchDate": "July 2017",
+        "origin": "Binance ecosystem",
+        "description": "A cryptocurrency originally introduced by Binance that now supports transactions and services within the BNB Chain ecosystem.",
+        "applications": [
+            "Blockchain transaction fees",
+            "Staking",
+            "Decentralized finance"
+        ],
+        "image": "images/bnb.webp"
+    },
+    {
+        "id": 5,
+        "name": "XRP",
+        "symbol": "XRP",
+        "category": "Payment Network Asset",
+        "launchDate": "June 2012",
+        "origin": "United States",
+        "description": "The native digital asset of the XRP Ledger, designed to facilitate efficient transfers of value.",
+        "applications": [
+            "Cross-border payments",
+            "Currency exchange",
+            "Liquidity services"
+        ],
+        "image": "images/xrp.webp"
+    },
+    {
+        "id": 6,
+        "name": "Cardano",
+        "symbol": "ADA",
+        "category": "Blockchain Platform",
+        "launchDate": "September 2017",
+        "origin": "International development team",
+        "description": "A proof-of-stake blockchain platform developed with an emphasis on academic research and formal engineering methods.",
+        "applications": [
+            "Smart contracts",
+            "Digital identity",
+            "Decentralized governance"
+        ],
+        "image": "images/cardano.webp"
+    },
+    {
+        "id": 7,
+        "name": "Dogecoin",
+        "symbol": "DOGE",
+        "category": "Digital Currency",
+        "launchDate": "December 6, 2013",
+        "origin": "United States and Australia",
+        "description": "A community-driven cryptocurrency originally inspired by an internet meme.",
+        "applications": [
+            "Online tipping",
+            "Peer-to-peer payments",
+            "Community fundraising"
+        ],
+        "image": "images/dogecoin.webp"
+    },
+    {
+        "id": 8,
+        "name": "Chainlink",
+        "symbol": "LINK",
+        "category": "Oracle Network Token",
+        "launchDate": "September 2017",
+        "origin": "United States",
+        "description": "A token supporting decentralized oracle services that connect blockchain applications with external data and systems.",
+        "applications": [
+            "External data integration",
+            "Automated insurance services",
+            "Financial price feeds"
+        ],
+        "image": "images/chainlink.webp"
+    },
+    {
+        "id": 9,
+        "name": "Avalanche",
+        "symbol": "AVAX",
+        "category": "Blockchain Platform",
+        "launchDate": "September 2020",
+        "origin": "United States",
+        "description": "A blockchain platform designed to support smart contracts and customizable blockchain networks.",
+        "applications": [
+            "Decentralized finance",
+            "Asset tokenization",
+            "Custom blockchain networks"
+        ],
+        "image": "images/avalanche.webp"
+    }
+]
