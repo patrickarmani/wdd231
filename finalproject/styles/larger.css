@@ -94,6 +94,28 @@
 	    padding: 0.5rem;
     }
 
+
+    /* Beginners Page */
+
+    .fundamentals {
+        max-width: 1400px;
+        margin: 0 auto;
+        padding: 2rem;
+    }
+
+    .fundamentals h1 {
+        font-size: 1.5rem;
+    }
+
+    #concepts-container {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2rem;
+    }
+
+    .concept-content h2 {
+        font-size: 1.2rem;
+    }
+
     footer	{
         padding: 1rem;
     }
