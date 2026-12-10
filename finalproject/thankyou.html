@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chain Academy - Thank you for registering</title>
+    <meta name="author" content="Patrick M. A. S. Armani">
+    <meta name="description"
+        content="Form completed and acknowledgment of registration.">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Chain Academy - Thank you for registering">
+    <meta property="og:site_name" content="Chain Academy">
+    <meta property="og:description" content="View your learning profile and educational goals at Chain Academy.">
+    <meta property="og:image"
+        content="https://patrickarmani.github.io/wdd231/finalproject/images/logochainacademy.webp">
+    <meta property="og:url" content="https://patrickarmani.github.io/wdd231/finalproject/thankyou.html">
+
+    <link rel="icon" href="images/favicon.ico">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Michroma&family=Oswald:wght@200..700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+
+    <script src="scripts/navigation.js" defer></script>
+    <script src="scripts/current-year.js" defer></script>
+    <script src="scripts/thankyou.js" defer></script>
+
+
+</head>
+
+<body>
+    <header>
+        <div class="header-content">
+            <img src="images/logochainacademy.webp" alt="Chain Academy logo" width="60" height="60">
+
+            <span class="site-name">Chain Academy<br>Blockchain for Beginners</span>
+
+
+            <span class="site-name-desktop">Chain Academy<br>Blockchain for Beginners</span>
+            <span class="menu-trigger">
+                <button id="nav-button" class="hamburger" type="button" aria-label="Toggle navigation"
+                    aria-expanded="false" aria-controls="navigation">
+                    <svg class="menu-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                        <path class="line--1" d="M0 40h62c13 0 6 28-4 18L35 35" />
+
+                        <path class="line--2" d="M0 50h70" />
+
+                        <path class="line--3" d="M0 60h62c13 0 6-28-4-18L35 65" />
+
+                    </svg>
+                </button>
+            </span>
+
+        </div>
+
+        <nav id="navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="beginners.html" >Beginners</a></li>
+                <li><a href="investment.html" >Investment</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="investor-profile">
+            <h1>Thank You!</h1>
+        
+            <p>Your learning profile has been submitted.</p>
+        
+            <p>Name: <span id="result-name"></span></p>
+        
+            <p>Experience: <span id="result-experience"></span></p>
+        
+            <p>Learning Goal: <span id="result-goal"></span></p>
+        
+            <a href="index.html">Return to Home</a>
+        </section>
+    </main>
+    <footer>
+        <div id="author-data">
+            <p>
+                &copy;
+                <span id="currentyear"></span>
+                Chain Academy <br> &bull; Developed by Patrick M. A. S. Armani<br>Blockchain Education for Everyone<br>
+                <a href="attributions.html">Attributions</a>
+                <a href="https://youtu.be/yubzJw0uiE4?si=2iwLhFWarfdcyD50">Project Demonstration</a>
+            </p>
+
+        </div>
+
+    </footer>
+
+
+
+</body>
+
+</html>

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chain Academy - DeFi and Crypto Investments</title>
+    <meta name="author" content="Patrick M. A. S. Armani">
+    <meta name="description"
+        content="Learn about decentralized finance, staking, liquidity pools, DeFi lending, and their potential rewards and risks.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Chain Academy - DeFi and Crypto Investments">
+    <meta property="og:site_name" content="Chain Academy">
+    <meta property="og:description" content="Explore decentralized finance, staking, liquidity pools, and DeFi lending.">
+    <meta property="og:image"
+        content="https://patrickarmani.github.io/wdd231/finalproject/images/logochainacademy.webp">
+    <meta property="og:url" content="https://patrickarmani.github.io/wdd231/finalproject/investment.html">
+    <link rel="icon" href="images/favicon.ico">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Michroma&family=Oswald:wght@200..700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+
+    <script src="scripts/navigation.js" defer></script>
+    <script src="scripts/current-year.js" defer></script>
+    
+
+</head>
+
+<body>
+    <header>
+        <div class="header-content">
+            <img src="images/logochainacademy.webp" alt="Chain Academy logo" width="60" height="60">
+
+            <span class="site-name">Chain Academy<br>Blockchain for Beginners</span>
+
+
+            <span class="site-name-desktop">Chain Academy<br>Blockchain for Beginners</span>
+            <span class="menu-trigger">
+                <button id="nav-button" class="hamburger" type="button" aria-label="Toggle navigation"
+                    aria-expanded="false" aria-controls="navigation">
+                    <svg class="menu-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                        <path class="line--1" d="M0 40h62c13 0 6 28-4 18L35 35" />
+
+                        <path class="line--2" d="M0 50h70" />
+
+                        <path class="line--3" d="M0 60h62c13 0 6-28-4-18L35 65" />
+
+                    </svg>
+                </button>
+            </span>
+
+        </div>
+
+        <nav id="navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="beginners.html">Beginners</a></li>
+                <li><a class="active" href="investment.html" aria-current="page">Investment</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="investment-intro">
+            <h1>Decentralized Finance and Investments</h1>
+        
+            <p>Explore decentralized finance, discover how blockchain-based
+               investment strategies work, and understand their potential rewards and risks.</p>
+    
+        
+            <div class="investment-cards">
+        
+                <article class="investment-card">
+                    <h2>Staking</h2>
+                    <p>Participate in blockchain network security by staking cryptocurrencies and 
+                       potentially earning rewards. Risks include
+                       price volatility and slashing.</p>
+                </article>
+        
+                <article class="investment-card">
+                    <h2>Liquidity Pools</h2>
+                    <p>Provide digital assets to decentralized exchanges and potentially earn trading fees. 
+                       Risks include impermanent loss and smart contract vulnerabilities.
+                    </p>
+                </article>
+        
+                <article class="investment-card">
+                    <h2>DeFi Lending</h2>
+                    <p>Supply cryptocurrencies to decentralized 
+                       lending protocols to potentially earn interest. 
+                       Returns are variable, and capital may be lost.
+                    </p>
+                </article>
+        
+            </div>
+        </section>
+
+        <section class="investor-profile">
+            <h2>Investor Profile</h2>
+        
+            <form method="get" action="thankyou.html">
+        
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" autocomplete="given-name" required>
+        
+                <label for="experience">Experience Level</label>
+                <select id="experience" name="experience" required>
+                    <option value="">Select your experience</option>
+                    <option value="Beginner">Beginner</option>
+                    <option value="Intermediate">Intermediate</option>
+                    <option value="Advanced">Advanced</option>
+                </select>
+        
+                <label for="goal">Learning Goal</label>
+                <select id="goal" name="goal" required>
+                    <option value="">Select your goal</option>
+                    <option value="Blockchain">Understand Blockchain</option>
+                    <option value="Cryptocurrencies">Learn about Cryptocurrencies</option>
+                    <option value="Investment Risks">Understand Investment Risks</option>
+                    <option value="DeFi">Understand Decentralized Finance</option>
+                </select>
+        
+                <button type="submit">Submit Profile</button>
+        
+            </form>
+        </section>
+    </main>
+    <footer>
+        <div id="author-data">
+            <p>
+                &copy;
+                <span id="currentyear"></span>
+                Chain Academy <br> &bull; Developed by Patrick M. A. S. Armani<br>Blockchain Education for Everyone<br>
+                <a href="attributions.html">Attributions</a>
+                <a href="https://youtu.be/yubzJw0uiE4?si=2iwLhFWarfdcyD50">Project Demonstration</a>
+            </p>
+
+        </div>
+
+    </footer>
+
+
+
+</body>
+
+</html>

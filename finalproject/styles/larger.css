@@ -144,6 +144,21 @@
         flex-shrink: 0;
     }
 
+    .investment-intro {
+        max-width: 1400px;
+        margin: 0 auto;
+        padding: 2rem;
+    }
+
+    .investment-intro h1 {
+        font-size: 1.5rem;
+    }
+
+    .investment-cards {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2rem;
+    }
+
     footer	{
         padding: 1rem;
     }

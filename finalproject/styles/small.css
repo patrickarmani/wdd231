@@ -325,16 +325,6 @@
             object-fit: contain;
         }
 
-        .crypto-content h3 {
-            font-size: 0.85rem;
-            margin: 0.5rem 0;
-        }
-
-        .crypto-content p {
-            font-size: 0.8rem;
-            margin: 0.25rem 0;
-        }
-
         .crypto-card:hover,
         .crypto-card:focus-visible {
             background-color: var(--color-gold);
@@ -455,6 +445,85 @@
     .attributions-page main a {
         color: var(--color-dark);
     }
+
+    .investment-intro {
+        padding: 1rem;
+    }
+
+    .investment-intro h1 {
+        text-align: center;
+        font-size: 1.25rem;
+    }
+
+    .investment-intro > p {
+        text-align: center;
+        line-height: 1.6;
+    }
+
+    .investment-cards {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .investment-card {
+        background-color: var(--color-secondary);
+        padding: 1rem;
+        border-radius: 8px;
+    }
+
+    .investment-card h2 {
+        font-size: 1.1rem;
+    }
+
+    .investment-card p {
+        line-height: 1.6;
+    }
+
+    .investor-profile {
+        background-color: var(--color-dark);
+        color: var(--color-background);
+        padding: 1.5rem;
+        margin: 1rem auto 2rem;
+        max-width: 700px;
+        border-radius: 8px;
+        width: calc(100% - 2rem);
+}
+
+    .investor-profile h2 {
+        text-align: center;
+        color: var(--color-gold);
+        font-size: 1.2rem;
+    }
+
+    .investor-profile form {
+        display: grid;
+        gap: .75rem;
+    }
+
+    .investor-profile input,
+    .investor-profile select {
+        width: 100%;
+        padding: .75rem;
+        border: 1px solid var(--color-secondary);
+        border-radius: 5px;
+        font: inherit;
+    }
+
+    .investor-profile button {
+        background-color: var(--color-gold);
+        color: var(--color-dark);
+        padding: .75rem;
+        border: none;
+        border-radius: 25px;
+        font: inherit;
+        cursor: pointer;
+        margin-top: 1rem;
+    }
+
+    .investor-profile a {
+    color: var(--color-gold);
+}
 
     footer {
         background-color: var(--color-primary);
