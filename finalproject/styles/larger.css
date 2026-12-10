@@ -24,7 +24,6 @@
 
     .site-name-desktop	{
         display: block;
-        font-size: 1rem;
         font-weight: 400;
         text-align: left;
         line-height: 1.2;
@@ -52,7 +51,6 @@
 
     #navigation a.active {
         border-left: none;
-        border-bottom:	3px solid var(--color-accent);
         background-color: var(--color-gold);
         color: var(--color-dark);
         border-bottom: 3px solid transparent;
@@ -167,4 +165,4 @@
         display: inline-block;
 	    margin:	0.5rem 1rem 0;
     }
-    
+}
