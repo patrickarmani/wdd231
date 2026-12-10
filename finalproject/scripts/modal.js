@@ -1,3 +1,5 @@
+import { isFavorite, toggleFavorite } from "./favorites.mjs";
+
 export function showCryptoModal(crypto) {
     const modal = document.getElementById("crypto-modal");
 
@@ -23,6 +25,10 @@ export function showCryptoModal(crypto) {
         <ul>
             ${crypto.applications.map(app => `<li>${app}</li>`).join("")}
         </ul>
+
+        <button id="favorite-button" type="button">
+            ${isFavorite(crypto.id) ? "Remove from Favorites" : "Save to Favorites"}
+        </button>
     `;
 
     modal.setAttribute("aria-labelledby", "modal-title");
@@ -31,6 +37,17 @@ export function showCryptoModal(crypto) {
         .addEventListener("click", () => {
             modal.close();
         });
+    
+    const favoriteButton = document.getElementById("favorite-button");
+
+    favoriteButton.addEventListener("click", () => {
+        toggleFavorite(crypto.id);
+
+        favoriteButton.textContent = isFavorite(crypto.id)
+            ? "Remove from Favorites"
+            : "Save to Favorites";
+    });
 
     modal.showModal();
 }
+
