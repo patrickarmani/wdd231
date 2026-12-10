@@ -281,6 +281,128 @@
         margin-bottom: 0;
     }
 
+
+
+    /* Cryptocurrencies Section */
+
+    .cryptocurrencies {
+        background-color: var(--color-dark);
+        color: var(--color-background);
+        padding: 1.5rem 1rem;
+    }
+
+    .cryptocurrencies h2 {
+        text-align: center;
+        font-size: 1.25rem;
+    }
+
+    .cryptocurrencies > p {
+        text-align: center;
+        line-height: 1.6;
+    }
+
+    #crypto-container {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.75rem;
+    }
+
+    .crypto-card {
+        background-color: var(--color-primary);
+        color: var(--color-background);
+        border: 1px solid var(--color-gold);
+        border-radius: 8px;
+        padding: 0.75rem;
+        text-align: center;
+        font-family: inherit;
+        cursor: pointer;
+        overflow-wrap: anywhere;
+    }
+
+        .crypto-card img {
+            width: 48px;
+            height: 48px;
+            object-fit: contain;
+        }
+
+        .crypto-content h3 {
+            font-size: 0.85rem;
+            margin: 0.5rem 0;
+        }
+
+        .crypto-content p {
+            font-size: 0.8rem;
+            margin: 0.25rem 0;
+        }
+
+        .crypto-card:hover,
+        .crypto-card:focus-visible {
+            background-color: var(--color-gold);
+            color: var(--color-dark);
+        }
+
+        /* Cryptocurrency Modal */
+
+    #crypto-modal {
+        width: 90%;
+        max-width: 500px;
+        max-height: 85vh;
+        overflow-y: auto;
+        background-color: var(--color-background);
+        color: var(--color-dark);
+        border: 2px solid var(--color-gold);
+        border-radius: 10px;
+        padding: 1.5rem;
+    }
+
+    #crypto-modal::backdrop {
+        background-color: rgba(0, 0, 0, 0.75);
+    }
+
+    #crypto-modal h2 {
+        font-size: 1.2rem;
+        padding-right: 1.5rem;
+    }
+
+    #crypto-modal h3 {
+        font-size: 1rem;
+    }
+
+    #crypto-modal p,
+    #crypto-modal li {
+        line-height: 1.5;
+    }
+
+    #crypto-modal img {
+        display: block;
+        margin: 1rem auto;
+        object-fit: contain;
+    }
+
+    #close-modal {
+        position: absolute;
+        top: 0.5rem;
+        right: 0.75rem;
+        background: transparent;
+        border: none;
+        color: var(--color-dark);
+        font-size: 2rem;
+        cursor: pointer;
+    }
+
+
+    .crypto-content span {
+        display: block;
+        font-size: 0.8rem;
+        margin: 0.25rem 0;
+    }
+
+    .crypto-content .crypto-name {
+        font-family: var(--font-heading, "Michroma", sans-serif);
+        font-size: 0.85rem;
+        margin: 0.5rem 0;
+    }
+
     footer {
         background-color: var(--color-primary);
         color:	var(--color-background);

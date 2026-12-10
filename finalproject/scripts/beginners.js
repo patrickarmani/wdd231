@@ -1,16 +1,13 @@
 import { fetchData } from "./data-service.mjs";
+import { showCryptoModal } from "./modal.js";
 
 const concepts = await fetchData("data/concepts.json");
-
-console.log(concepts);
-
 const cryptocurrencies = await fetchData("data/cryptocurrencies.json");
 
-console.log(cryptocurrencies);
-
 const conceptsContainer = document.getElementById("concepts-container");
-console.log(conceptsContainer);
+const cryptoContainer = document.getElementById("crypto-container");
 
+// Display concepts
 
 concepts.forEach(concept => {
     conceptsContainer.innerHTML += `
@@ -31,5 +28,39 @@ concepts.forEach(concept => {
     `;
 });
 
+// Display cryptocurrencies
 
+cryptocurrencies.forEach(crypto => {
+    cryptoContainer.innerHTML += `
+        <button class="crypto-card" type="button" data-id="${crypto.id}">
+            <img src="${crypto.image}"
+                 alt="${crypto.name} logo"
+                 width="64"
+                 height="64"
+                 loading="lazy">
 
+            <span class="crypto-content">
+                <span class="crypto-name">${crypto.name}</span>
+                <span>${crypto.symbol}</span>
+                <span>${crypto.category}</span>
+                <span>${crypto.launchDate}</span>
+            </span>
+        </button>
+    `;
+});
+
+// Open cryptocurrency modal
+
+document.querySelectorAll(".crypto-card").forEach(card => {
+    card.addEventListener("click", () => {
+        const id = Number(card.dataset.id);
+
+        const selectedCrypto = cryptocurrencies.find(
+            crypto => crypto.id === id
+        );
+
+        if (selectedCrypto) {
+            showCryptoModal(selectedCrypto);
+        }
+    });
+});

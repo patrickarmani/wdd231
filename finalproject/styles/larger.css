@@ -116,6 +116,34 @@
         font-size: 1.2rem;
     }
 
+    .cryptocurrencies {
+    padding: 2rem;
+}
+
+    .cryptocurrencies h2 {
+        font-size: 1.5rem;
+    }
+
+    #crypto-container {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        max-width: 1200px;
+        margin: 0 auto;
+        gap: 1rem;
+    }
+
+    .crypto-card {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        text-align: left;
+    }
+
+    .crypto-card img {
+        width: 64px;
+        height: 64px;
+        flex-shrink: 0;
+    }
+
     footer	{
         padding: 1rem;
     }
