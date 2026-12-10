@@ -416,6 +416,46 @@
         cursor: pointer;
     }
 
+
+    .attributions-page header {
+        display: block;
+        text-align: center;
+    }
+
+    .attributions-page h1 {
+        font-size: 1.25rem;
+    }
+
+    .attributions-page header a {
+        color: var(--color-background);
+    }
+
+    .attributions-page main {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 1rem;
+    }
+
+    .attributions-page section {
+        background-color: var(--color-secondary);
+        padding: 1rem;
+        margin-bottom: 1rem;
+        border-radius: 8px;
+    }
+
+    .attributions-page h2 {
+        font-size: 1.1rem;
+        margin-top: 0;
+    }
+
+    .attributions-page p {
+        line-height: 1.6;
+    }
+
+    .attributions-page main a {
+        color: var(--color-dark);
+    }
+
     footer {
         background-color: var(--color-primary);
         color:	var(--color-background);
@@ -425,8 +465,11 @@
 
     footer p{
         margin:	0.5rem 0;
+        line-height: 1.6;
     }
 
     footer a {
         color: var(--color-background);
+        display: block;
+        margin-top: 0.75rem;
     }
